@@ -1,0 +1,6 @@
+[project]
+name = "magic-fortune-ball"
+version = "1.0.0"
+description = "🔮 魔法命运之球"
+requires-python = ">=3.8"
+dependencies = ["streamlit"]

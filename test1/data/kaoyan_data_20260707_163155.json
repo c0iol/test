@@ -1,0 +1,427 @@
+{
+  "source": "汇总",
+  "scraped_at": "2026-07-07T16:31:55.972874",
+  "universities": [],
+  "programs": [],
+  "enrollment_plans": [],
+  "admission_records": [],
+  "announcements": [
+    {
+      "title": "硕士目录",
+      "url": "https://yz.chsi.com.cn/zsml/",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "复试调剂",
+      "url": "https://yz.chsi.com.cn/yztj/",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "复试分数线",
+      "url": "https://yz.chsi.com.cn/kyzx/zt/kyfs.shtml",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "专业学位",
+      "url": "https://yz.chsi.com.cn/kyzx/zt/zsxz.shtml",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "招生简章",
+      "url": "https://yz.chsi.com.cn/kyzx/zsjz/",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "专业库",
+      "url": "https://yz.chsi.com.cn/zyk/",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "招生政策",
+      "url": "https://yz.chsi.com.cn/zsgs/zsinfo/queryzszc.action",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "专业目录",
+      "url": "https://yz.chsi.com.cn/zsml/",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "复试录取办法",
+      "url": "https://yz.chsi.com.cn/zsgs/fslq/",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "录取名单",
+      "url": "https://yz.chsi.com.cn/zsgs/mdgs/?entrytype=yzgr",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "《2026年全国硕士研究生招生工作管理规定》",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250925/2293432170.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部关于印发《2026年全国硕士研究生招生工作管理规定》的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250924/2293432108.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部办公厅关于进一步规范和加强研究生培养管理的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/201903/20190301/1772948100.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部办公厅关于进一步规范和加强研究生考试招生工作的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/201903/20190301/1772948095.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部办公厅关于做好2026年高校思想政治工作骨干在职攻读博士学位专项计划工作的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202605/20260509/2293469177.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部部署2026年全国硕士研究生招生复试录取工作",
+      "url": "https://yz.chsi.com.cn/kyzx/kydt/202602/20260228/2293449091.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "2026年全国硕士研究生招生考试各项工作准备就绪",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202512/20251219/2293443369.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部办公厅关于做好2026年退役大学生士兵专项硕士研究生招生计划招生工作的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202512/20251215/2293443076.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部学位管理与研究生教育司负责人就《卓越工程师教育认证标准》答记者问",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202512/20251211/2293442903.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部部署2026年全国硕士研究生招生考试安全工作",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202511/20251124/2293442260.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部部署2026年全国硕士研究生考试招生工作",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202509/20250924/2293432113.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部部署2025年全国硕士研究生招生复试录取工作",
+      "url": "https://yz.chsi.com.cn/kyzx/kydt/202502/20250224/2293352961.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "关于做好2025年同等学力人员申请硕士学位外国语水平和学科综合水平全国统一考试工作的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202502/20250214/2293354430.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部办公厅关于做好2025年退役大学生士兵专项硕士研究生招生计划招生工作的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202412/20241203/2293348238.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部部署2025年全国硕士研究生招生考试安全工作",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202411/20241121/2293347893.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "教育部关于印发《2025年全国硕士研究生招生工作管理规定》的通知",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "《2025年全国硕士研究生招生工作管理规定》",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "第三章\r\n                报名",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html#part03",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "第七章\r\n                复试",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html#part07",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "第八章\r\n                调剂",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202410/20241008/2293342617.html#part08",
+      "publish_date": null,
+      "source": "研招网",
+      "content_summary": null,
+      "category": "招生动态"
+    },
+    {
+      "title": "自命题专业课资料真题",
+      "url": "https://www.kaoyan.cn/tools-box/zhenti",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "2026研考国家线发布",
+      "url": "https://kaoyan.eol.cn/nnews/202602/t20260228_2720029.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "历年考研报考人数",
+      "url": "https://www.eol.cn/e_ky/zt/common/bmrs/",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研备考",
+      "url": "https://kaoyan.eol.cn/fu_xi/zhinan/",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "2026考研全流程",
+      "url": "https://www.eol.cn/e_ky/zt/common/kylc/pc.shtml?",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "2025研究生招生调查报告",
+      "url": "https://kaoyan.eol.cn/e_ky/zt/report/2025/index.html",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研动态",
+      "url": "https://kaoyan.eol.cn/nnews/",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研大纲",
+      "url": "https://kaoyan.eol.cn/e_ky/zt/2023/dgjx/index.html",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研复试参考书",
+      "url": "https://kaoyan.eol.cn/nnews/202401/t20240111_2554061.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "重庆院校巡展",
+      "url": "https://www.eol.cn/e_df/chongqing/html/2024yz/PC/index.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研常识",
+      "url": "https://www.eol.cn/e_ky/zt/common/kybk/",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "招生简章",
+      "url": "https://www.eol.cn/e_ky/zt/common/yanzhao/",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "推免院校名单",
+      "url": "https://www.eol.cn/e_ky/zt/gxmd/tm.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "硕士研究生近五年考研真题及答案汇总",
+      "url": "https://kaoyan.eol.cn/e_ky/zt/common/zhenti/",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "各地区考研成绩查询时间及入口",
+      "url": "https://www.eol.cn/e_ky/zt/app/2020cjcx/index.html",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "2026年考研交流群",
+      "url": "https://kaoyan.eol.cn/e_ky/zt/yanyouqun/index.html",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "免费领：27考研全程备考规划",
+      "url": "https://www.kaoyan.cn/course-detail/53",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "研究生考试阅卷",
+      "url": "https://kaoyan.eol.cn//kaoyan.eol.cn/nnews/201812/t20181211_1636831.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "硕士研究生查成绩",
+      "url": "https://chafen.kaoyan.eol.cn/index.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "国家线公布",
+      "url": "https://kaoyan.eol.cn//www.eol.cn/html/ky/fsx/index.shtml",
+      "publish_date": null,
+      "source": "中国教育在线",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研论坛",
+      "url": "http://bbs.kaoyan.com",
+      "publish_date": null,
+      "source": "考研帮",
+      "content_summary": null,
+      "category": "考研资讯"
+    },
+    {
+      "title": "考研帮",
+      "url": "http://www.kaoyan.com",
+      "publish_date": null,
+      "source": "考研帮",
+      "content_summary": null,
+      "category": "考研资讯"
+    }
+  ],
+  "error": null
+}
